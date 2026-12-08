@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>حاسبة فاتورة</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>حاسبة فاتورة</h1>
+
+  <p><label>الصنف: <input id="itemName" type="text"></label></p>
+  <p><label>الكمية: <input id="itemQty" type="number"></label></p>
+  <p><label>السعر: <input id="itemPrice" type="number"></label></p>
+  <button id="addBtn">أضف الصنف</button>
+    <button id="delLastRowBtn">امسح آخر سطر</button>
+
+
+  <p id="errorMsg"></p>
+
+  <table>
+    <thead>
+      <tr><th>الصنف</th><th>الكمية</th><th>السعر</th><th>القيمة</th></tr>
+    </thead>
+    <tbody id="itemsBody"></tbody>
+  </table>
+
+  <h2>الإجمالي: <span id="total">0.00</span></h2>
+
+  <script src="invoice.js"></script>
+</body>
+</html>

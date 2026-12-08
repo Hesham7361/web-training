@@ -1,0 +1,47 @@
+/* الصفحة كلها */
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  line-height: 1.8;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 16px;
+  background-color: #3a50b7;
+  color: #b51b1b;
+}
+
+/* العناوين */
+h1, h2 {
+  color: #14532d;
+}
+
+/* الصور لا تخرج عن عرض الشاشة */
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
+
+/* الجدول */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #999;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background-color: #dcfce7;
+}
+
+/* للشاشات الصغيرة فقط */
+@media (max-width: 600px) {
+  h1 { font-size: 24px; }
+  th, td { padding: 4px; font-size: 14px; }
+}
+
+input, button { font-size: 16px; padding: 8px; }
+#errorMsg { color: #b91c1c; font-weight: bold; }
